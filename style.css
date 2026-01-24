@@ -6,7 +6,7 @@ body {
 
 /* Navbar */
 .navbar {
-    background-color:darkmagenta;
+    background-color:rgb(11, 10, 11);
     padding: 15px;
     color: white;
 }
@@ -28,6 +28,11 @@ body {
     color: white;
     text-align: center;
     padding: 80px 20px;
+    
+    
+    
+
+
 }
 
 /* Section */
@@ -94,4 +99,10 @@ footer {
     color: white;
     text-align: center;
     padding: 10px;
+}
+
+img{
+    height: 200px;
+    width: 400px;
+    margin-left: 40px;
 }
